@@ -36,10 +36,11 @@ python train_model.py
 Predict gender:
 
 ```bash
-python predict_gender.py Prasad
+python predict_gender.py Ashok
 ```
 ## output images
-<img width="1920" height="1216" alt="image" src="https://github.com/user-attachments/assets/d8f70c20-cb70-476b-b7e8-49f007f70673" />
+<img width="1920" height="1459" alt="image" src="https://github.com/user-attachments/assets/a3d31922-3c47-4e1a-84d2-aef969c37efa" />
+
 <img width="1920" height="2235" alt="image" src="https://github.com/user-attachments/assets/5ecea2eb-41ce-4d45-8141-380952d04817" />
 <img width="1920" height="1112" alt="image" src="https://github.com/user-attachments/assets/a0ec3e77-b8ea-4d77-b44a-7379a718fbd4" />
 
